@@ -2,21 +2,29 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Cambridge_data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) dataset named Cambridge_data, deposited on OpenNeuro (ds007714) by Gemma Bale and colleagues and mirrored on NEMAR. The data are organized in BIDS format as SNIRF recordings with accompanying JSON and TSV metadata files (65 files, about 1.24 GB). The source deposit does not document the experimental paradigm, participant characteristics, or recording setup, so these details should be obtained from the original authors.",
+  "description": "Cambridge_data is a functional near-infrared spectroscopy (fNIRS) dataset in BIDS format containing SNIRF recordings from 64 subjects performing a visual task (task-visual). Data were contributed by Gemma Bale, John O'Brien and Emilia Butters (University of Cambridge) and are mirrored on NEMAR from OpenNeuro ds007714. The release notes document known issues: SNIRF unit metadata (TimeUnit, LengthUnit, dataUnit) that prevents loading in MNE-Python, one truncated recording (sub-s45), and event files that are not sorted by onset.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
-    "Enter author names here": {}
+    "Enter author names here": {},
+    "Gemma Bale": {},
+    "John O'Brien": {},
+    "Emilia Butters": {
+      "orcid": "0000-0003-4409-8284"
+    }
   },
   "keywords": [
     {
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "optical neuroimaging"
+      "term": "visual task"
+    },
+    {
+      "term": "visual cortex"
     },
     {
       "term": "SNIRF"
@@ -62,5 +70,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d9844c22520926b669fc3709705077e8ee4ac2acc9175a8bc75b8a44e53ae60d"
+  "source_hash": "f6aad3b1832c7795e4520fe5d7a8ce8c979cbb7ae2ba698a7c76460e3c8a6f4b"
 }
